@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: "DotNet Observability"
+    orgId: 1
+    folder: "POC .NET"
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards

@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ObservabilityDemo.Api", "ObservabilityDemo.Api\ObservabilityDemo.Api.csproj", "{96E82D6F-988C-DBD8-9BA7-C533D8F2EB4B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{96E82D6F-988C-DBD8-9BA7-C533D8F2EB4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96E82D6F-988C-DBD8-9BA7-C533D8F2EB4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96E82D6F-988C-DBD8-9BA7-C533D8F2EB4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96E82D6F-988C-DBD8-9BA7-C533D8F2EB4B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AB41EFFE-B772-4F6C-BD73-A342AE713691}
+	EndGlobalSection
+EndGlobal
